@@ -1,1 +1,1 @@
-print("rushi")
+print("rushi!")
